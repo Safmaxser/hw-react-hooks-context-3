@@ -1,0 +1,142 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.auth-system {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.auth-system__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+
+  background-color: #f8f9fb;
+  border-radius: 5px;
+}
+
+.auth-system__form {
+  display: flex;
+  gap: 10px;
+}
+
+.auth-system__form > input {
+  padding: 0 10px;
+
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.auth-system__form > button {
+  color: green;
+  border: 1px solid green;
+}
+
+.auth-system__title {
+  margin: 0;
+}
+
+.auth-system__profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth-system__profile > h3 {
+  margin: 0;
+}
+
+.auth-system__profile > img {
+  border-radius: 50%;
+}
+
+.auth-system__profile > button {
+  color: red;
+  border: 1px solid red;
+}
+
+.auth-system__body {
+  display: flex;
+  padding: 20px 100px;
+
+  overflow-y: auto;
+}
+
+.auth-system__news-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+
+  /* grid-auto-rows: minmax(100px, max-content); */
+  grid-auto-flow: row dense;
+  gap: 50px;
+
+}
+
+.auth-system__news-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.auth-system__news-item > img {
+  margin: 0;
+  width: 100%;
+
+  border-radius: 4px 4px 0 0;
+}
+
+.auth-system__news-title {
+  margin: 0;
+  padding: 10px;
+}
+
+.auth-system__news-title::first-letter {
+  text-transform: uppercase;
+}
+
+.auth-system__news-text {
+  margin: 0;
+  padding: 10px;
+
+  text-align: left;
+}
+
+.auth-system__logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+  padding: 70px 30px;
+  width: 100%;
+
+  background-color: #e7ebee;
+  border-radius: 5px;
+}
+
+.auth-system__logo > h1 {
+  margin: 0;
+
+  font-weight: normal;
+}
+
+.auth-system__logo > h2 {
+  margin: 0;
+
+  font-weight: normal;
+}
